@@ -1,0 +1,3011 @@
+{
+  "summary": {
+    "modelName": "Mid-fusion prognostic model",
+    "outcomeLabel": "5-year death",
+    "cohortDescription": "Rectal cancer radiotherapy cohort with paired dose imaging and clinical covariates",
+    "evaluationSplit": "Independent held-out test set (n=46)",
+    "threshold": 0.078252875,
+    "thresholdDefinition": "Held-out test median of predicted risk (research stratification only; not a clinical decision cutoff).",
+    "browseCategoryRules": "Illustrative profile categories combine TNM stage, predicted risk relative to the test-set median, and follow-up status for exploratory case browsing in this demonstration.",
+    "deploymentMode": "precomputed_retrieval",
+    "totalTestCases": 46,
+    "discordantDowngrade": 18,
+    "discordantUpgrade": 4,
+    "concordantLow": 3,
+    "concordantHigh": 3,
+    "other": 18,
+    "withGradcam": 10
+  },
+  "cases": [
+    {
+      "id": "042009-3014",
+      "scenarioKind": "other",
+      "scenario": "Other held-out test profile",
+      "tnm": "III",
+      "age": 66,
+      "kps": "NA",
+      "totalDose": "50.0",
+      "fractions": 25,
+      "chemo": "No",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.942",
+      "scoreCaption": "Above-median risk",
+      "classLabel": "Above-median risk",
+      "discordance": "Other held-out test profile",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 2041.0,
+      "inputImage": "assets/042009-3014_input.png",
+      "heatmapImage": "assets/042009-3014_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 042009-3014: Mid-fusion predicted risk 0.942 (above the held-out test median 0.0783). Observed 5-year death: no. Profile: Other held-out test profile.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "66"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "NA"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "25"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "No"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "46.6 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "25.8 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "14.8%"
+        }
+      ]
+    },
+    {
+      "id": "045278-1986",
+      "scenarioKind": "discordant_downgrade",
+      "scenario": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "tnm": "III",
+      "age": 46,
+      "kps": "NA",
+      "totalDose": "48.0",
+      "fractions": 24,
+      "chemo": "Yes",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.068",
+      "scoreCaption": "Below-median risk",
+      "classLabel": "Below-median risk",
+      "discordance": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 137.0,
+      "inputImage": "assets/045278-1986_input.png",
+      "heatmapImage": "assets/045278-1986_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 045278-1986: Mid-fusion predicted risk 0.068 (below the held-out test median 0.0783). Observed 5-year death: no. Profile: Clinical high-risk (TNM III/IV), model below median, favorable follow-up.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "46"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "NA"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "48.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "24"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "30.3 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "0.0 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "15.5%"
+        }
+      ]
+    },
+    {
+      "id": "040797-1986",
+      "scenarioKind": "other",
+      "scenario": "Other held-out test profile",
+      "tnm": "III",
+      "age": 49,
+      "kps": "NA",
+      "totalDose": "50.4",
+      "fractions": 28,
+      "chemo": "No",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.642",
+      "scoreCaption": "Above-median risk",
+      "classLabel": "Above-median risk",
+      "discordance": "Other held-out test profile",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 2332.0,
+      "inputImage": "assets/040797-1986_input.png",
+      "heatmapImage": "assets/040797-1986_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 040797-1986: Mid-fusion predicted risk 0.642 (above the held-out test median 0.0783). Observed 5-year death: no. Profile: Other held-out test profile.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "49"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "NA"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.4"
+        },
+        {
+          "label": "Fractions",
+          "value": "28"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "No"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "16.7 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "0.0 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "10.2%"
+        }
+      ]
+    },
+    {
+      "id": "049538-1986",
+      "scenarioKind": "discordant_downgrade",
+      "scenario": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "tnm": "III",
+      "age": 43,
+      "kps": "NA",
+      "totalDose": "50.0",
+      "fractions": 25,
+      "chemo": "Yes",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.065",
+      "scoreCaption": "Below-median risk",
+      "classLabel": "Below-median risk",
+      "discordance": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 879.0,
+      "inputImage": "assets/049538-1986_input.png",
+      "heatmapImage": "assets/049538-1986_heatmap.png",
+      "hasGradcam": true,
+      "descriptor": "Case 049538-1986: Mid-fusion predicted risk 0.065 (below the held-out test median 0.0783). Observed 5-year death: no. Profile: Clinical high-risk (TNM III/IV), model below median, favorable follow-up.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "43"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "NA"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "25"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "34.6 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "0.0 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "14.4%"
+        }
+      ]
+    },
+    {
+      "id": "037182-2967",
+      "scenarioKind": "discordant_upgrade",
+      "scenario": "Clinical lower-risk (TNM I/II), model above median, adverse follow-up",
+      "tnm": "II",
+      "age": 53,
+      "kps": "NA",
+      "totalDose": "50.4",
+      "fractions": 28,
+      "chemo": "No",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.593",
+      "scoreCaption": "Above-median risk",
+      "classLabel": "Above-median risk",
+      "discordance": "Clinical lower-risk (TNM I/II), model above median, adverse follow-up",
+      "event5": 1,
+      "osEvent": 1,
+      "osDays": 1067.0,
+      "inputImage": "assets/037182-2967_input.png",
+      "heatmapImage": "assets/037182-2967_heatmap.png",
+      "hasGradcam": true,
+      "descriptor": "Case 037182-2967: Mid-fusion predicted risk 0.593 (above the held-out test median 0.0783). Observed 5-year death: yes. Profile: Clinical lower-risk (TNM I/II), model above median, adverse follow-up.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "II"
+        },
+        {
+          "label": "Age (years)",
+          "value": "53"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "NA"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.4"
+        },
+        {
+          "label": "Fractions",
+          "value": "28"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "No"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "50.0 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "31.6 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "19.6%"
+        }
+      ]
+    },
+    {
+      "id": "037094-2967",
+      "scenarioKind": "discordant_upgrade",
+      "scenario": "Clinical lower-risk (TNM I/II), model above median, adverse follow-up",
+      "tnm": "II",
+      "age": 60,
+      "kps": "NA",
+      "totalDose": "50.4",
+      "fractions": 28,
+      "chemo": "Yes",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.416",
+      "scoreCaption": "Above-median risk",
+      "classLabel": "Above-median risk",
+      "discordance": "Clinical lower-risk (TNM I/II), model above median, adverse follow-up",
+      "event5": 1,
+      "osEvent": 1,
+      "osDays": 728.0,
+      "inputImage": "assets/037094-2967_input.png",
+      "heatmapImage": "assets/037094-2967_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 037094-2967: Mid-fusion predicted risk 0.416 (above the held-out test median 0.0783). Observed 5-year death: yes. Profile: Clinical lower-risk (TNM I/II), model above median, adverse follow-up.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "II"
+        },
+        {
+          "label": "Age (years)",
+          "value": "60"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "NA"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.4"
+        },
+        {
+          "label": "Fractions",
+          "value": "28"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "47.7 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "23.2 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "17.3%"
+        }
+      ]
+    },
+    {
+      "id": "045672-1986",
+      "scenarioKind": "other",
+      "scenario": "Other held-out test profile",
+      "tnm": "III",
+      "age": 62,
+      "kps": "NA",
+      "totalDose": "50.0",
+      "fractions": 25,
+      "chemo": "Yes",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.086",
+      "scoreCaption": "Above-median risk",
+      "classLabel": "Above-median risk",
+      "discordance": "Other held-out test profile",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 1034.0,
+      "inputImage": "assets/045672-1986_input.png",
+      "heatmapImage": "assets/045672-1986_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 045672-1986: Mid-fusion predicted risk 0.086 (above the held-out test median 0.0783). Observed 5-year death: no. Profile: Other held-out test profile.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "62"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "NA"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "25"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "21.1 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "0.0 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "9.0%"
+        }
+      ]
+    },
+    {
+      "id": "044792-1986",
+      "scenarioKind": "concordant_low",
+      "scenario": "Below-median model risk with favorable follow-up",
+      "tnm": "II",
+      "age": 45,
+      "kps": "NA",
+      "totalDose": "50.0",
+      "fractions": 25,
+      "chemo": "Yes",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.074",
+      "scoreCaption": "Below-median risk",
+      "classLabel": "Below-median risk",
+      "discordance": "Below-median model risk with favorable follow-up",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 482.0,
+      "inputImage": "assets/044792-1986_input.png",
+      "heatmapImage": "assets/044792-1986_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 044792-1986: Mid-fusion predicted risk 0.074 (below the held-out test median 0.0783). Observed 5-year death: no. Profile: Below-median model risk with favorable follow-up.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "II"
+        },
+        {
+          "label": "Age (years)",
+          "value": "45"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "NA"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "25"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "42.4 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "10.0 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "17.8%"
+        }
+      ]
+    },
+    {
+      "id": "041824-3014",
+      "scenarioKind": "other",
+      "scenario": "Other held-out test profile",
+      "tnm": "III",
+      "age": 56,
+      "kps": "NA",
+      "totalDose": "46.0",
+      "fractions": 23,
+      "chemo": "No",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.215",
+      "scoreCaption": "Above-median risk",
+      "classLabel": "Above-median risk",
+      "discordance": "Other held-out test profile",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 831.0,
+      "inputImage": "assets/041824-3014_input.png",
+      "heatmapImage": "assets/041824-3014_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 041824-3014: Mid-fusion predicted risk 0.215 (above the held-out test median 0.0783). Observed 5-year death: no. Profile: Other held-out test profile.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "56"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "NA"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "46.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "23"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "No"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "46.3 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "16.3 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "19.9%"
+        }
+      ]
+    },
+    {
+      "id": "044553-1986",
+      "scenarioKind": "other",
+      "scenario": "Other held-out test profile",
+      "tnm": "III",
+      "age": 36,
+      "kps": "NA",
+      "totalDose": "50.0",
+      "fractions": 25,
+      "chemo": "Yes",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.092",
+      "scoreCaption": "Above-median risk",
+      "classLabel": "Above-median risk",
+      "discordance": "Other held-out test profile",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 522.0,
+      "inputImage": "assets/044553-1986_input.png",
+      "heatmapImage": "assets/044553-1986_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 044553-1986: Mid-fusion predicted risk 0.092 (above the held-out test median 0.0783). Observed 5-year death: no. Profile: Other held-out test profile.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "36"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "NA"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "25"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "3.7 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "0.0 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "3.2%"
+        }
+      ]
+    },
+    {
+      "id": "040818-3014",
+      "scenarioKind": "other",
+      "scenario": "Other held-out test profile",
+      "tnm": "NA",
+      "age": 73,
+      "kps": "NA",
+      "totalDose": "41.4",
+      "fractions": 23,
+      "chemo": "No",
+      "doseGroup": "With boost",
+      "score": "0.235",
+      "scoreCaption": "Above-median risk",
+      "classLabel": "Above-median risk",
+      "discordance": "Other held-out test profile",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 784.0,
+      "inputImage": "assets/040818-3014_input.png",
+      "heatmapImage": "assets/040818-3014_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 040818-3014: Mid-fusion predicted risk 0.235 (above the held-out test median 0.0783). Observed 5-year death: no. Profile: Other held-out test profile.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "NA"
+        },
+        {
+          "label": "Age (years)",
+          "value": "73"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "NA"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "41.4"
+        },
+        {
+          "label": "Fractions",
+          "value": "23"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "No"
+        },
+        {
+          "label": "Dose group",
+          "value": "With boost"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "27.5 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "11.9 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "14.0%"
+        }
+      ]
+    },
+    {
+      "id": "061945",
+      "scenarioKind": "discordant_downgrade",
+      "scenario": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "tnm": "III",
+      "age": 52,
+      "kps": 90,
+      "totalDose": "25.0",
+      "fractions": 5,
+      "chemo": "No",
+      "doseGroup": "Palliative / short course",
+      "score": "0.064",
+      "scoreCaption": "Below-median risk",
+      "classLabel": "Below-median risk",
+      "discordance": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 84.0,
+      "inputImage": "assets/061945_input.png",
+      "heatmapImage": "assets/061945_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 061945: Mid-fusion predicted risk 0.064 (below the held-out test median 0.0783). Observed 5-year death: no. Profile: Clinical high-risk (TNM III/IV), model below median, favorable follow-up.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "52"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "90"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "25.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "5"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "No"
+        },
+        {
+          "label": "Dose group",
+          "value": "Palliative / short course"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "21.0 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "8.8 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "0.0%"
+        }
+      ]
+    },
+    {
+      "id": "050108-1986",
+      "scenarioKind": "other",
+      "scenario": "Other held-out test profile",
+      "tnm": "III",
+      "age": 33,
+      "kps": 90,
+      "totalDose": "50.0",
+      "fractions": 25,
+      "chemo": "Yes",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.079",
+      "scoreCaption": "Above-median risk",
+      "classLabel": "Above-median risk",
+      "discordance": "Other held-out test profile",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 880.0,
+      "inputImage": "assets/050108-1986_input.png",
+      "heatmapImage": "assets/050108-1986_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 050108-1986: Mid-fusion predicted risk 0.079 (above the held-out test median 0.0783). Observed 5-year death: no. Profile: Other held-out test profile.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "33"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "90"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "25"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "33.8 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "0.0 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "11.9%"
+        }
+      ]
+    },
+    {
+      "id": "041074-3014",
+      "scenarioKind": "other",
+      "scenario": "Other held-out test profile",
+      "tnm": "III",
+      "age": 60,
+      "kps": "NA",
+      "totalDose": "50.4",
+      "fractions": 28,
+      "chemo": "No",
+      "doseGroup": "With boost",
+      "score": "0.162",
+      "scoreCaption": "Above-median risk",
+      "classLabel": "Above-median risk",
+      "discordance": "Other held-out test profile",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 786.0,
+      "inputImage": "assets/041074-3014_input.png",
+      "heatmapImage": "assets/041074-3014_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 041074-3014: Mid-fusion predicted risk 0.162 (above the held-out test median 0.0783). Observed 5-year death: no. Profile: Other held-out test profile.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "60"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "NA"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.4"
+        },
+        {
+          "label": "Fractions",
+          "value": "28"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "No"
+        },
+        {
+          "label": "Dose group",
+          "value": "With boost"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "18.9 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "0.0 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "10.2%"
+        }
+      ]
+    },
+    {
+      "id": "044626-1986",
+      "scenarioKind": "discordant_downgrade",
+      "scenario": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "tnm": "III",
+      "age": 47,
+      "kps": "NA",
+      "totalDose": "56.0",
+      "fractions": 28,
+      "chemo": "Yes",
+      "doseGroup": "With boost",
+      "score": "0.078",
+      "scoreCaption": "Below-median risk",
+      "classLabel": "Below-median risk",
+      "discordance": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 323.0,
+      "inputImage": "assets/044626-1986_input.png",
+      "heatmapImage": "assets/044626-1986_heatmap.png",
+      "hasGradcam": true,
+      "descriptor": "Case 044626-1986: Mid-fusion predicted risk 0.078 (below the held-out test median 0.0783). Observed 5-year death: no. Profile: Clinical high-risk (TNM III/IV), model below median, favorable follow-up.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "47"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "NA"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "56.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "28"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "With boost"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "34.5 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "0.0 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "9.1%"
+        }
+      ]
+    },
+    {
+      "id": "046009-1986",
+      "scenarioKind": "discordant_downgrade",
+      "scenario": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "tnm": "III",
+      "age": 41,
+      "kps": 90,
+      "totalDose": "25.0",
+      "fractions": 5,
+      "chemo": "No",
+      "doseGroup": "Palliative / short course",
+      "score": "0.064",
+      "scoreCaption": "Below-median risk",
+      "classLabel": "Below-median risk",
+      "discordance": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 2554.0,
+      "inputImage": "assets/046009-1986_input.png",
+      "heatmapImage": "assets/046009-1986_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 046009-1986: Mid-fusion predicted risk 0.064 (below the held-out test median 0.0783). Observed 5-year death: no. Profile: Clinical high-risk (TNM III/IV), model below median, favorable follow-up.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "41"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "90"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "25.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "5"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "No"
+        },
+        {
+          "label": "Dose group",
+          "value": "Palliative / short course"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "21.4 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "8.4 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "0.0%"
+        }
+      ]
+    },
+    {
+      "id": "061827-1986",
+      "scenarioKind": "discordant_downgrade",
+      "scenario": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "tnm": "III",
+      "age": 53,
+      "kps": 90,
+      "totalDose": "50.0",
+      "fractions": 25,
+      "chemo": "Yes",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.061",
+      "scoreCaption": "Below-median risk",
+      "classLabel": "Below-median risk",
+      "discordance": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": null,
+      "inputImage": "assets/061827-1986_input.png",
+      "heatmapImage": "assets/061827-1986_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 061827-1986: Mid-fusion predicted risk 0.061 (below the held-out test median 0.0783). Observed 5-year death: no. Profile: Clinical high-risk (TNM III/IV), model below median, favorable follow-up.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "53"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "90"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "25"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "40.4 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "4.4 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "16.5%"
+        }
+      ]
+    },
+    {
+      "id": "050298-1986",
+      "scenarioKind": "discordant_downgrade",
+      "scenario": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "tnm": "III",
+      "age": 46,
+      "kps": 80,
+      "totalDose": "50.0",
+      "fractions": 25,
+      "chemo": "Yes",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.069",
+      "scoreCaption": "Below-median risk",
+      "classLabel": "Below-median risk",
+      "discordance": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 847.0,
+      "inputImage": "assets/050298-1986_input.png",
+      "heatmapImage": "assets/050298-1986_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 050298-1986: Mid-fusion predicted risk 0.069 (below the held-out test median 0.0783). Observed 5-year death: no. Profile: Clinical high-risk (TNM III/IV), model below median, favorable follow-up.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "46"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "80"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "25"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "43.3 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "14.4 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "14.5%"
+        }
+      ]
+    },
+    {
+      "id": "045377-1986",
+      "scenarioKind": "discordant_upgrade",
+      "scenario": "Clinical lower-risk (TNM I/II), model above median, adverse follow-up",
+      "tnm": "NA",
+      "age": 39,
+      "kps": "NA",
+      "totalDose": "45.0",
+      "fractions": 15,
+      "chemo": "Yes",
+      "doseGroup": "With boost",
+      "score": "0.080",
+      "scoreCaption": "Above-median risk",
+      "classLabel": "Above-median risk",
+      "discordance": "Clinical lower-risk (TNM I/II), model above median, adverse follow-up",
+      "event5": 1,
+      "osEvent": 1,
+      "osDays": 85.0,
+      "inputImage": "assets/045377-1986_input.png",
+      "heatmapImage": "assets/045377-1986_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 045377-1986: Mid-fusion predicted risk 0.080 (above the held-out test median 0.0783). Observed 5-year death: yes. Profile: Clinical lower-risk (TNM I/II), model above median, adverse follow-up.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "NA"
+        },
+        {
+          "label": "Age (years)",
+          "value": "39"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "NA"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "45.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "15"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "With boost"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "28.2 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "6.5 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "6.1%"
+        }
+      ]
+    },
+    {
+      "id": "062320",
+      "scenarioKind": "other",
+      "scenario": "Other held-out test profile",
+      "tnm": "NA",
+      "age": 54,
+      "kps": 80,
+      "totalDose": "50.0",
+      "fractions": 25,
+      "chemo": "Yes",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.089",
+      "scoreCaption": "Above-median risk",
+      "classLabel": "Above-median risk",
+      "discordance": "Other held-out test profile",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 26.0,
+      "inputImage": "assets/062320_input.png",
+      "heatmapImage": "assets/062320_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 062320: Mid-fusion predicted risk 0.089 (above the held-out test median 0.0783). Observed 5-year death: no. Profile: Other held-out test profile.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "NA"
+        },
+        {
+          "label": "Age (years)",
+          "value": "54"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "80"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "25"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "44.5 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "7.5 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "13.5%"
+        }
+      ]
+    },
+    {
+      "id": "049259-1986",
+      "scenarioKind": "concordant_high",
+      "scenario": "Above-median model risk with adverse follow-up",
+      "tnm": "IV",
+      "age": 56,
+      "kps": 80,
+      "totalDose": "50.0",
+      "fractions": 25,
+      "chemo": "Yes",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.120",
+      "scoreCaption": "Above-median risk",
+      "classLabel": "Above-median risk",
+      "discordance": "Above-median model risk with adverse follow-up",
+      "event5": 1,
+      "osEvent": 1,
+      "osDays": 876.0,
+      "inputImage": "assets/049259-1986_input.png",
+      "heatmapImage": "assets/049259-1986_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 049259-1986: Mid-fusion predicted risk 0.120 (above the held-out test median 0.0783). Observed 5-year death: yes. Profile: Above-median model risk with adverse follow-up.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "IV"
+        },
+        {
+          "label": "Age (years)",
+          "value": "56"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "80"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "25"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "45.5 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "10.5 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "13.7%"
+        }
+      ]
+    },
+    {
+      "id": "062353",
+      "scenarioKind": "concordant_low",
+      "scenario": "Below-median model risk with favorable follow-up",
+      "tnm": "II",
+      "age": 75,
+      "kps": 80,
+      "totalDose": "50.0",
+      "fractions": 25,
+      "chemo": "Yes",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.063",
+      "scoreCaption": "Below-median risk",
+      "classLabel": "Below-median risk",
+      "discordance": "Below-median model risk with favorable follow-up",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": null,
+      "inputImage": "assets/062353_input.png",
+      "heatmapImage": "assets/062353_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 062353: Mid-fusion predicted risk 0.063 (below the held-out test median 0.0783). Observed 5-year death: no. Profile: Below-median model risk with favorable follow-up.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "II"
+        },
+        {
+          "label": "Age (years)",
+          "value": "75"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "80"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "25"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "23.7 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "0.0 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "10.5%"
+        }
+      ]
+    },
+    {
+      "id": "050449-1986",
+      "scenarioKind": "other",
+      "scenario": "Other held-out test profile",
+      "tnm": "NA",
+      "age": 55,
+      "kps": 80,
+      "totalDose": "25.0",
+      "fractions": 5,
+      "chemo": "No",
+      "doseGroup": "Palliative / short course",
+      "score": "0.107",
+      "scoreCaption": "Above-median risk",
+      "classLabel": "Above-median risk",
+      "discordance": "Other held-out test profile",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 847.0,
+      "inputImage": "assets/050449-1986_input.png",
+      "heatmapImage": "assets/050449-1986_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 050449-1986: Mid-fusion predicted risk 0.107 (above the held-out test median 0.0783). Observed 5-year death: no. Profile: Other held-out test profile.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "NA"
+        },
+        {
+          "label": "Age (years)",
+          "value": "55"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "80"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "25.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "5"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "No"
+        },
+        {
+          "label": "Dose group",
+          "value": "Palliative / short course"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "20.0 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "0.0 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "0.0%"
+        }
+      ]
+    },
+    {
+      "id": "046309-1986",
+      "scenarioKind": "other",
+      "scenario": "Other held-out test profile",
+      "tnm": "III",
+      "age": 64,
+      "kps": "NA",
+      "totalDose": "50.0",
+      "fractions": 25,
+      "chemo": "Yes",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.080",
+      "scoreCaption": "Above-median risk",
+      "classLabel": "Above-median risk",
+      "discordance": "Other held-out test profile",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 2053.0,
+      "inputImage": "assets/046309-1986_input.png",
+      "heatmapImage": "assets/046309-1986_heatmap.png",
+      "hasGradcam": true,
+      "descriptor": "Case 046309-1986: Mid-fusion predicted risk 0.080 (above the held-out test median 0.0783). Observed 5-year death: no. Profile: Other held-out test profile.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "64"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "NA"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "25"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "39.1 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "0.0 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "11.6%"
+        }
+      ]
+    },
+    {
+      "id": "045129-1986",
+      "scenarioKind": "other",
+      "scenario": "Other held-out test profile",
+      "tnm": "NA",
+      "age": 36,
+      "kps": "NA",
+      "totalDose": "62.5",
+      "fractions": 25,
+      "chemo": "Yes",
+      "doseGroup": "Re-irradiation",
+      "score": "0.160",
+      "scoreCaption": "Above-median risk",
+      "classLabel": "Above-median risk",
+      "discordance": "Other held-out test profile",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 430.0,
+      "inputImage": "assets/045129-1986_input.png",
+      "heatmapImage": "assets/045129-1986_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 045129-1986: Mid-fusion predicted risk 0.160 (above the held-out test median 0.0783). Observed 5-year death: no. Profile: Other held-out test profile.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "NA"
+        },
+        {
+          "label": "Age (years)",
+          "value": "36"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "NA"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "62.5"
+        },
+        {
+          "label": "Fractions",
+          "value": "25"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "Re-irradiation"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "14.6 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "0.0 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "8.4%"
+        }
+      ]
+    },
+    {
+      "id": "049053-1986",
+      "scenarioKind": "discordant_downgrade",
+      "scenario": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "tnm": "III",
+      "age": 70,
+      "kps": 80,
+      "totalDose": "50.0",
+      "fractions": 25,
+      "chemo": "Yes",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.064",
+      "scoreCaption": "Below-median risk",
+      "classLabel": "Below-median risk",
+      "discordance": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 613.0,
+      "inputImage": "assets/049053-1986_input.png",
+      "heatmapImage": "assets/049053-1986_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 049053-1986: Mid-fusion predicted risk 0.064 (below the held-out test median 0.0783). Observed 5-year death: no. Profile: Clinical high-risk (TNM III/IV), model below median, favorable follow-up.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "70"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "80"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "25"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "47.9 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "26.5 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "19.9%"
+        }
+      ]
+    },
+    {
+      "id": "045642-1986",
+      "scenarioKind": "other",
+      "scenario": "Other held-out test profile",
+      "tnm": "IV",
+      "age": 63,
+      "kps": "NA",
+      "totalDose": "50.0",
+      "fractions": 25,
+      "chemo": "Yes",
+      "doseGroup": "With boost",
+      "score": "0.159",
+      "scoreCaption": "Above-median risk",
+      "classLabel": "Above-median risk",
+      "discordance": "Other held-out test profile",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 1037.0,
+      "inputImage": "assets/045642-1986_input.png",
+      "heatmapImage": "assets/045642-1986_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 045642-1986: Mid-fusion predicted risk 0.159 (above the held-out test median 0.0783). Observed 5-year death: no. Profile: Other held-out test profile.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "IV"
+        },
+        {
+          "label": "Age (years)",
+          "value": "63"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "NA"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "25"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "With boost"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "16.5 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "0.0 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "8.6%"
+        }
+      ]
+    },
+    {
+      "id": "062217",
+      "scenarioKind": "discordant_downgrade",
+      "scenario": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "tnm": "III",
+      "age": 68,
+      "kps": 90,
+      "totalDose": "50.0",
+      "fractions": 25,
+      "chemo": "Yes",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.060",
+      "scoreCaption": "Below-median risk",
+      "classLabel": "Below-median risk",
+      "discordance": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 72.0,
+      "inputImage": "assets/062217_input.png",
+      "heatmapImage": "assets/062217_heatmap.png",
+      "hasGradcam": true,
+      "descriptor": "Case 062217: Mid-fusion predicted risk 0.060 (below the held-out test median 0.0783). Observed 5-year death: no. Profile: Clinical high-risk (TNM III/IV), model below median, favorable follow-up.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "68"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "90"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "25"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "48.0 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "31.3 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "17.9%"
+        }
+      ]
+    },
+    {
+      "id": "046190-1986",
+      "scenarioKind": "concordant_high",
+      "scenario": "Above-median model risk with adverse follow-up",
+      "tnm": "IV",
+      "age": 63,
+      "kps": "NA",
+      "totalDose": "50.0",
+      "fractions": 25,
+      "chemo": "Yes",
+      "doseGroup": "With boost",
+      "score": "0.154",
+      "scoreCaption": "Above-median risk",
+      "classLabel": "Above-median risk",
+      "discordance": "Above-median model risk with adverse follow-up",
+      "event5": 1,
+      "osEvent": 1,
+      "osDays": 1234.0,
+      "inputImage": "assets/046190-1986_input.png",
+      "heatmapImage": "assets/046190-1986_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 046190-1986: Mid-fusion predicted risk 0.154 (above the held-out test median 0.0783). Observed 5-year death: yes. Profile: Above-median model risk with adverse follow-up.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "IV"
+        },
+        {
+          "label": "Age (years)",
+          "value": "63"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "NA"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "25"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "With boost"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "46.2 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "25.8 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "11.6%"
+        }
+      ]
+    },
+    {
+      "id": "046060-1986",
+      "scenarioKind": "discordant_downgrade",
+      "scenario": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "tnm": "III",
+      "age": 60,
+      "kps": "NA",
+      "totalDose": "50.0",
+      "fractions": 25,
+      "chemo": "Yes",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.067",
+      "scoreCaption": "Below-median risk",
+      "classLabel": "Below-median risk",
+      "discordance": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 153.0,
+      "inputImage": "assets/046060-1986_input.png",
+      "heatmapImage": "assets/046060-1986_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 046060-1986: Mid-fusion predicted risk 0.067 (below the held-out test median 0.0783). Observed 5-year death: no. Profile: Clinical high-risk (TNM III/IV), model below median, favorable follow-up.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "60"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "NA"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "25"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "17.4 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "0.0 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "15.2%"
+        }
+      ]
+    },
+    {
+      "id": "049206-1986",
+      "scenarioKind": "discordant_downgrade",
+      "scenario": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "tnm": "III",
+      "age": 63,
+      "kps": 80,
+      "totalDose": "25.0",
+      "fractions": 5,
+      "chemo": "No",
+      "doseGroup": "Palliative / short course",
+      "score": "0.067",
+      "scoreCaption": "Below-median risk",
+      "classLabel": "Below-median risk",
+      "discordance": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 937.0,
+      "inputImage": "assets/049206-1986_input.png",
+      "heatmapImage": "assets/049206-1986_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 049206-1986: Mid-fusion predicted risk 0.067 (below the held-out test median 0.0783). Observed 5-year death: no. Profile: Clinical high-risk (TNM III/IV), model below median, favorable follow-up.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "63"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "80"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "25.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "5"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "No"
+        },
+        {
+          "label": "Dose group",
+          "value": "Palliative / short course"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "20.4 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "6.2 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "0.0%"
+        }
+      ]
+    },
+    {
+      "id": "036632-2967",
+      "scenarioKind": "concordant_high",
+      "scenario": "Above-median model risk with adverse follow-up",
+      "tnm": "III",
+      "age": 78,
+      "kps": "NA",
+      "totalDose": "39.7",
+      "fractions": 22,
+      "chemo": "No",
+      "doseGroup": "Other",
+      "score": "0.710",
+      "scoreCaption": "Above-median risk",
+      "classLabel": "Above-median risk",
+      "discordance": "Above-median model risk with adverse follow-up",
+      "event5": 1,
+      "osEvent": 1,
+      "osDays": 229.0,
+      "inputImage": "assets/036632-2967_input.png",
+      "heatmapImage": "assets/036632-2967_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 036632-2967: Mid-fusion predicted risk 0.710 (above the held-out test median 0.0783). Observed 5-year death: yes. Profile: Above-median model risk with adverse follow-up.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "78"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "NA"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "39.7"
+        },
+        {
+          "label": "Fractions",
+          "value": "22"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "No"
+        },
+        {
+          "label": "Dose group",
+          "value": "Other"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "29.8 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "4.0 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "21.0%"
+        }
+      ]
+    },
+    {
+      "id": "035873-1986",
+      "scenarioKind": "discordant_upgrade",
+      "scenario": "Clinical lower-risk (TNM I/II), model above median, adverse follow-up",
+      "tnm": "NA",
+      "age": 49,
+      "kps": "NA",
+      "totalDose": "50.0",
+      "fractions": 25,
+      "chemo": "No",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.718",
+      "scoreCaption": "Above-median risk",
+      "classLabel": "Above-median risk",
+      "discordance": "Clinical lower-risk (TNM I/II), model above median, adverse follow-up",
+      "event5": 1,
+      "osEvent": 1,
+      "osDays": 115.0,
+      "inputImage": "assets/035873-1986_input.png",
+      "heatmapImage": "assets/035873-1986_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 035873-1986: Mid-fusion predicted risk 0.718 (above the held-out test median 0.0783). Observed 5-year death: yes. Profile: Clinical lower-risk (TNM I/II), model above median, adverse follow-up.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "NA"
+        },
+        {
+          "label": "Age (years)",
+          "value": "49"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "NA"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "25"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "No"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "2.1 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "0.0 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "8.2%"
+        }
+      ]
+    },
+    {
+      "id": "045089-1986",
+      "scenarioKind": "discordant_downgrade",
+      "scenario": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "tnm": "III",
+      "age": 52,
+      "kps": "NA",
+      "totalDose": "56.0",
+      "fractions": 28,
+      "chemo": "Yes",
+      "doseGroup": "With boost",
+      "score": "0.067",
+      "scoreCaption": "Below-median risk",
+      "classLabel": "Below-median risk",
+      "discordance": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 433.0,
+      "inputImage": "assets/045089-1986_input.png",
+      "heatmapImage": "assets/045089-1986_heatmap.png",
+      "hasGradcam": true,
+      "descriptor": "Case 045089-1986: Mid-fusion predicted risk 0.067 (below the held-out test median 0.0783). Observed 5-year death: no. Profile: Clinical high-risk (TNM III/IV), model below median, favorable follow-up.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "52"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "NA"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "56.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "28"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "With boost"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "0.2 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "0.0 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "2.4%"
+        }
+      ]
+    },
+    {
+      "id": "046305-1986",
+      "scenarioKind": "discordant_downgrade",
+      "scenario": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "tnm": "III",
+      "age": 26,
+      "kps": "NA",
+      "totalDose": "50.0",
+      "fractions": 25,
+      "chemo": "Yes",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.066",
+      "scoreCaption": "Below-median risk",
+      "classLabel": "Below-median risk",
+      "discordance": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 2060.0,
+      "inputImage": "assets/046305-1986_input.png",
+      "heatmapImage": "assets/046305-1986_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 046305-1986: Mid-fusion predicted risk 0.066 (below the held-out test median 0.0783). Observed 5-year death: no. Profile: Clinical high-risk (TNM III/IV), model below median, favorable follow-up.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "26"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "NA"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "25"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "31.2 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "0.0 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "12.2%"
+        }
+      ]
+    },
+    {
+      "id": "061804-1986",
+      "scenarioKind": "discordant_downgrade",
+      "scenario": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "tnm": "III",
+      "age": 67,
+      "kps": 90,
+      "totalDose": "25.0",
+      "fractions": 5,
+      "chemo": "No",
+      "doseGroup": "Palliative / short course",
+      "score": "0.064",
+      "scoreCaption": "Below-median risk",
+      "classLabel": "Below-median risk",
+      "discordance": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 266.0,
+      "inputImage": "assets/061804-1986_input.png",
+      "heatmapImage": "assets/061804-1986_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 061804-1986: Mid-fusion predicted risk 0.064 (below the held-out test median 0.0783). Observed 5-year death: no. Profile: Clinical high-risk (TNM III/IV), model below median, favorable follow-up.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "67"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "90"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "25.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "5"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "No"
+        },
+        {
+          "label": "Dose group",
+          "value": "Palliative / short course"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "15.0 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "0.0 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "0.0%"
+        }
+      ]
+    },
+    {
+      "id": "049224-1986",
+      "scenarioKind": "other",
+      "scenario": "Other held-out test profile",
+      "tnm": "III",
+      "age": 41,
+      "kps": 80,
+      "totalDose": "50.0",
+      "fractions": 25,
+      "chemo": "Yes",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.064",
+      "scoreCaption": "Below-median risk",
+      "classLabel": "Below-median risk",
+      "discordance": "Other held-out test profile",
+      "event5": 1,
+      "osEvent": 1,
+      "osDays": 378.0,
+      "inputImage": "assets/049224-1986_input.png",
+      "heatmapImage": "assets/049224-1986_heatmap.png",
+      "hasGradcam": true,
+      "descriptor": "Case 049224-1986: Mid-fusion predicted risk 0.064 (below the held-out test median 0.0783). Observed 5-year death: yes. Profile: Other held-out test profile.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "41"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "80"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "25"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "42.1 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "7.8 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "14.9%"
+        }
+      ]
+    },
+    {
+      "id": "042010-3014",
+      "scenarioKind": "other",
+      "scenario": "Other held-out test profile",
+      "tnm": "III",
+      "age": 69,
+      "kps": "NA",
+      "totalDose": "50.4",
+      "fractions": 28,
+      "chemo": "No",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.443",
+      "scoreCaption": "Above-median risk",
+      "classLabel": "Above-median risk",
+      "discordance": "Other held-out test profile",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 447.0,
+      "inputImage": "assets/042010-3014_input.png",
+      "heatmapImage": "assets/042010-3014_heatmap.png",
+      "hasGradcam": true,
+      "descriptor": "Case 042010-3014: Mid-fusion predicted risk 0.443 (above the held-out test median 0.0783). Observed 5-year death: no. Profile: Other held-out test profile.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "69"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "NA"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.4"
+        },
+        {
+          "label": "Fractions",
+          "value": "28"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "No"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "45.4 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "23.3 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "12.7%"
+        }
+      ]
+    },
+    {
+      "id": "049309-1986",
+      "scenarioKind": "other",
+      "scenario": "Other held-out test profile",
+      "tnm": "III",
+      "age": 61,
+      "kps": 80,
+      "totalDose": "50.0",
+      "fractions": 25,
+      "chemo": "Yes",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.069",
+      "scoreCaption": "Below-median risk",
+      "classLabel": "Below-median risk",
+      "discordance": "Other held-out test profile",
+      "event5": 1,
+      "osEvent": 1,
+      "osDays": 731.0,
+      "inputImage": "assets/049309-1986_input.png",
+      "heatmapImage": "assets/049309-1986_heatmap.png",
+      "hasGradcam": true,
+      "descriptor": "Case 049309-1986: Mid-fusion predicted risk 0.069 (below the held-out test median 0.0783). Observed 5-year death: yes. Profile: Other held-out test profile.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "61"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "80"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "25"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "33.0 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "0.0 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "12.9%"
+        }
+      ]
+    },
+    {
+      "id": "061723-1986",
+      "scenarioKind": "discordant_downgrade",
+      "scenario": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "tnm": "III",
+      "age": 59,
+      "kps": 90,
+      "totalDose": "25.0",
+      "fractions": 5,
+      "chemo": "No",
+      "doseGroup": "Palliative / short course",
+      "score": "0.065",
+      "scoreCaption": "Below-median risk",
+      "classLabel": "Below-median risk",
+      "discordance": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": null,
+      "inputImage": "assets/061723-1986_input.png",
+      "heatmapImage": "assets/061723-1986_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 061723-1986: Mid-fusion predicted risk 0.065 (below the held-out test median 0.0783). Observed 5-year death: no. Profile: Clinical high-risk (TNM III/IV), model below median, favorable follow-up.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "59"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "90"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "25.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "5"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "No"
+        },
+        {
+          "label": "Dose group",
+          "value": "Palliative / short course"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "33.9 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "0.0 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "7.0%"
+        }
+      ]
+    },
+    {
+      "id": "045826-1986",
+      "scenarioKind": "other",
+      "scenario": "Other held-out test profile",
+      "tnm": "III",
+      "age": 63,
+      "kps": "NA",
+      "totalDose": "50.0",
+      "fractions": 25,
+      "chemo": "Yes",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.078",
+      "scoreCaption": "Above-median risk",
+      "classLabel": "Above-median risk",
+      "discordance": "Other held-out test profile",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 185.0,
+      "inputImage": "assets/045826-1986_input.png",
+      "heatmapImage": "assets/045826-1986_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 045826-1986: Mid-fusion predicted risk 0.078 (above the held-out test median 0.0783). Observed 5-year death: no. Profile: Other held-out test profile.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "63"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "NA"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "25"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "45.9 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "21.8 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "14.2%"
+        }
+      ]
+    },
+    {
+      "id": "049199-1986",
+      "scenarioKind": "concordant_low",
+      "scenario": "Below-median model risk with favorable follow-up",
+      "tnm": "II",
+      "age": 54,
+      "kps": 80,
+      "totalDose": "50.0",
+      "fractions": 25,
+      "chemo": "Yes",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.067",
+      "scoreCaption": "Below-median risk",
+      "classLabel": "Below-median risk",
+      "discordance": "Below-median model risk with favorable follow-up",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 1133.0,
+      "inputImage": "assets/049199-1986_input.png",
+      "heatmapImage": "assets/049199-1986_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 049199-1986: Mid-fusion predicted risk 0.067 (below the held-out test median 0.0783). Observed 5-year death: no. Profile: Below-median model risk with favorable follow-up.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "II"
+        },
+        {
+          "label": "Age (years)",
+          "value": "54"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "80"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "25"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "22.7 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "0.0 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "10.6%"
+        }
+      ]
+    },
+    {
+      "id": "046263-1986",
+      "scenarioKind": "discordant_downgrade",
+      "scenario": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "tnm": "III",
+      "age": 23,
+      "kps": "NA",
+      "totalDose": "50.0",
+      "fractions": 25,
+      "chemo": "Yes",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.061",
+      "scoreCaption": "Below-median risk",
+      "classLabel": "Below-median risk",
+      "discordance": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 895.0,
+      "inputImage": "assets/046263-1986_input.png",
+      "heatmapImage": "assets/046263-1986_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 046263-1986: Mid-fusion predicted risk 0.061 (below the held-out test median 0.0783). Observed 5-year death: no. Profile: Clinical high-risk (TNM III/IV), model below median, favorable follow-up.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "23"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "NA"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "25"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "21.8 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "0.0 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "12.4%"
+        }
+      ]
+    },
+    {
+      "id": "061812-1986",
+      "scenarioKind": "discordant_downgrade",
+      "scenario": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "tnm": "III",
+      "age": 71,
+      "kps": 90,
+      "totalDose": "50.0",
+      "fractions": 25,
+      "chemo": "Yes",
+      "doseGroup": "Conventional (45-52Gy)",
+      "score": "0.061",
+      "scoreCaption": "Below-median risk",
+      "classLabel": "Below-median risk",
+      "discordance": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": null,
+      "inputImage": "assets/061812-1986_input.png",
+      "heatmapImage": "assets/061812-1986_heatmap.png",
+      "hasGradcam": true,
+      "descriptor": "Case 061812-1986: Mid-fusion predicted risk 0.061 (below the held-out test median 0.0783). Observed 5-year death: no. Profile: Clinical high-risk (TNM III/IV), model below median, favorable follow-up.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "71"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "90"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "25"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "Conventional (45-52Gy)"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "24.5 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "0.0 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "15.0%"
+        }
+      ]
+    },
+    {
+      "id": "041150-3014",
+      "scenarioKind": "other",
+      "scenario": "Other held-out test profile",
+      "tnm": "III",
+      "age": 68,
+      "kps": "NA",
+      "totalDose": "50.4",
+      "fractions": 28,
+      "chemo": "Yes",
+      "doseGroup": "With boost",
+      "score": "0.081",
+      "scoreCaption": "Above-median risk",
+      "classLabel": "Above-median risk",
+      "discordance": "Other held-out test profile",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 779.0,
+      "inputImage": "assets/041150-3014_input.png",
+      "heatmapImage": "assets/041150-3014_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 041150-3014: Mid-fusion predicted risk 0.081 (above the held-out test median 0.0783). Observed 5-year death: no. Profile: Other held-out test profile.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "68"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "NA"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "50.4"
+        },
+        {
+          "label": "Fractions",
+          "value": "28"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "Yes"
+        },
+        {
+          "label": "Dose group",
+          "value": "With boost"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "30.2 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "2.6 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "23.5%"
+        }
+      ]
+    },
+    {
+      "id": "061913-1986",
+      "scenarioKind": "discordant_downgrade",
+      "scenario": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "tnm": "III",
+      "age": 59,
+      "kps": 90,
+      "totalDose": "25.0",
+      "fractions": 5,
+      "chemo": "No",
+      "doseGroup": "Palliative / short course",
+      "score": "0.074",
+      "scoreCaption": "Below-median risk",
+      "classLabel": "Below-median risk",
+      "discordance": "Clinical high-risk (TNM III/IV), model below median, favorable follow-up",
+      "event5": 0,
+      "osEvent": 0,
+      "osDays": 52.0,
+      "inputImage": "assets/061913-1986_input.png",
+      "heatmapImage": "assets/061913-1986_heatmap.png",
+      "hasGradcam": false,
+      "descriptor": "Case 061913-1986: Mid-fusion predicted risk 0.074 (below the held-out test median 0.0783). Observed 5-year death: no. Profile: Clinical high-risk (TNM III/IV), model below median, favorable follow-up.",
+      "clinicalInputs": [
+        {
+          "label": "TNM stage",
+          "value": "III"
+        },
+        {
+          "label": "Age (years)",
+          "value": "59"
+        },
+        {
+          "label": "Karnofsky",
+          "value": "90"
+        },
+        {
+          "label": "Total dose (Gy)",
+          "value": "25.0"
+        },
+        {
+          "label": "Fractions",
+          "value": "5"
+        },
+        {
+          "label": "Concurrent chemotherapy",
+          "value": "No"
+        },
+        {
+          "label": "Dose group",
+          "value": "Palliative / short course"
+        },
+        {
+          "label": "PTV mean dose",
+          "value": "20.2 Gy"
+        },
+        {
+          "label": "PTV D95",
+          "value": "6.8 Gy"
+        },
+        {
+          "label": "Body V30",
+          "value": "0.0%"
+        }
+      ]
+    }
+  ]
+}
